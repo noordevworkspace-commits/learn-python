@@ -20,3 +20,6 @@ b = int(input ( "2nd number : "))
 
 print ("total sum :", a+b)
 
+
+
+

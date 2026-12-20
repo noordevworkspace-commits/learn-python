@@ -9,5 +9,10 @@ print("Hello, World!")
 
 #pip is a package manager for Python that allows you to install and manage additional libraries and dependencies that are not included in the standard library. It simplifies the process of installing, upgrading, and removing Python packages. 
 
+name= (input("what is your name ?"))
+
+print ("Hello", name)
 
 
+
+print ("how are you today ?")
