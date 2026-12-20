@@ -57,3 +57,7 @@ print (nameshort)
 print (character1)
 
 #  here 0 1 2  will count but 3 wont .
+
+
+
+#  
