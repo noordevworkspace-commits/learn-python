@@ -4,4 +4,3 @@ title = "the name   is bond james  bond"
 
 print (title.replace("   " , " ").replace("  " , " "))
 
-# the name  is bond james bond
