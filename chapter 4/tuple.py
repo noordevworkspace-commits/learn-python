@@ -31,3 +31,10 @@ print(type(c))# answer will be tuple
 
 
 
+data = (1 ,2,3 ,4 , "rohan" , False , "Noor")
+
+# you cannot chnage tuple  
+
+# data[0]  = 54 you cant cng tuple or str
+
+
